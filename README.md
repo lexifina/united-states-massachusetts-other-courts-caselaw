@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Massachusetts
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Massachusetts, United States, which global-law reads at `united-states/massachusetts-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Massachusetts, United States, which global-law reads at `united-states/massachusetts/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Massachusetts in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 9,741 decisions from 1671-10-31 to the end of the source (Mass. L. Rptr., Rec. Co. Ct., Mass. App. Dec., Mass. Supp., Rep. Cont. El., Super. Ct. Jud., Davis L. Ct. Cas., Mass. App. Div., Wheel. Cr. Cas.).
